@@ -8,7 +8,7 @@ export function EoW2026() {
         <>
             <HeaderWithImage src={EoW2026Logo} border={true}>
                 <h1 className='text-red-400 text-2xl'>Welcome to the STK End-of-Year Marathon of 2026 page!</h1>
-                <p>This event will be held day <b>December 12 of 2026</b>. <br /> It will be organized by Gusta, with some support by FabianF. <br /> The race will be hosted into the server <i>STK Konqi's Enduro Resort</i>. <br />You don't need to register to participate in this event. <br /> Just enter in the specified day at 16:00 UTC (converted times to your region in: <a className='text-red-400 hover:text-red-500' href="https://www.timeanddate.com/worldclock/fixedtime.html?msg=STK+Marathon%27s+race+start+time&iso=20261010T16&p1=1440" target="_blank">Time zone converter</a>). and have fun! </p>
+                <p>This event will be held day <b>December 12 of 2026</b>. <br /> It will be organized by Gusta and hosted into the server <i>STK Konqi's Enduro Resort</i>. <br />You don't need to register to participate in this event. <br /> Just enter in the specified day at 16:00 UTC (converted times to your region in: <a className='text-red-400 hover:text-red-500' href="https://www.timeanddate.com/worldclock/fixedtime.html?msg=STK+Marathon%27s+race+start+time&iso=20261010T16&p1=1440" target="_blank">Time zone converter</a>). and have fun! </p>
                 <strong className='text-red-500'>Selected track of the year: Snow Peak 75 laps (normal direction)</strong>
             </HeaderWithImage>
             <div className='mt-2.5 mb-2.5'>
