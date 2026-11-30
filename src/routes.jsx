@@ -11,12 +11,13 @@ import {
   HallOfFame,
   ServersList,
   BunchOfLinks,
-  ErrorScreen
+  ErrorScreen,
+  Register
 } from "./containers"
 
 export const router = createHashRouter([
   {
-    path: "/",  element: <Main />, errorElement: <ErrorScreen />,
+    path: "/", element: <Main />, errorElement: <ErrorScreen />,
     children: [
       { index: true, element: <Home /> },
       { path: "/events", element: <Events /> },
@@ -28,8 +29,8 @@ export const router = createHashRouter([
       { path: "/halloffame", element: <HallOfFame /> },
       { path: "/servers", element: <ServersList /> },
       { path: "/links", element: <BunchOfLinks /> },
-    ]
-  }
+    ],
+  }, { path: "/register", element: <Register /> }
 ]);
 
 export default router

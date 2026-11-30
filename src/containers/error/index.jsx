@@ -2,7 +2,7 @@ import { useRouteError, isRouteErrorResponse } from 'react-router-dom'
 import { BackgroundContainer } from '../../components'
 
 export function ErrorScreen() {
-    const error = useRouteError();
+    const error = useRouteError()
 
     if (isRouteErrorResponse(error)) {
         return (
@@ -11,13 +11,13 @@ export function ErrorScreen() {
                 <p>{error.statusText}</p>
                 {error.data?.message && <p>{error.data.message}</p>}
             </BackgroundContainer>
-        );
+        )
+    } else {
+        return (
+            <BackgroundContainer>
+                <h1>Error</h1>
+                <p>{error?.message || 'Unknown error lol'}</p>
+            </BackgroundContainer>
+        )
     }
-
-    return (
-        <BackgroundContainer>
-            <h1>Error</h1>
-            <p>{error?.message || 'Unknown error lol'}</p>
-        </BackgroundContainer>
-    );
 }

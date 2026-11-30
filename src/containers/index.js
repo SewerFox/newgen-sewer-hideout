@@ -12,3 +12,6 @@ export * from "./hall_fame"
 export * from "./homepage"
 export * from "./links"
 export * from "./servers"
+
+// Register page
+export * from "./register"
