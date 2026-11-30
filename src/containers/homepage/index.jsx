@@ -7,7 +7,7 @@ export function Home() {
     return (
         <>
             <HeaderWithImage src={Nine} border={false}>
-                <h1 className='text-4xl text-green-600 font-bold'>Ha, ha, ha! You've been hacked by Nine...</h1>
+                <h1 className='text-4xl text-green-600 font-bold mb-2'>Ha, ha, ha! You've been hacked by Nine...</h1>
                 <h2 className='text-2xl text-green-200'>Oops, I ain't Nine lol, so... <span className='text-green-300'>you've been hacked by gusta the sewer fox</span></h2>
             </HeaderWithImage>
             <TextBox>
