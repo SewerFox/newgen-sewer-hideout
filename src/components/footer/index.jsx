@@ -38,16 +38,16 @@ export function Footer() {
         <div className="flex flex-col gap-2.5 md:items-center justify-between text-2xl
         border-t-2 border-t-green-600 pb-1.5">
             <h3 className="text-green-500 text-left text-3xl mt-2" >Some sites</h3>
-            <div className="flex flex-col md:flex-row items-start text-left justify-around gap-10">
+            <div className="grid md:grid-cols-5 items-start text-left justify-around gap-10">
                 <div className="sm:flex sm:flex-col sm:justify-between">
                     <p>My STK chat channels</p>
                     <div className="sm:flex sm:flex-col ">
                         {mySTKChats.map((button, index) => (
-                            <a key={index} className="flex text-lime-500 hover:text-lime-600 text-left text-lg md:text-sms" href={button.href} target="_blank">
+                            <a key={index} className="flex text-lime-500 hover:text-lime-600 text-left text-lg" href={button.href} target="_blank">
                                 {button.text}
                             </a>
                         ))}
-                        <p className="flex text-lime-500 text-left text-lg md:text-sms">The channels have text<br />and voice-call bridges</p>
+                        <p className="font-black text-lime-400 text-left text-lg">These channels have text and voice-call bridges</p>
                     </div>
                 </div>
 
@@ -55,7 +55,7 @@ export function Footer() {
                     <p>My Social Medias</p>
                     <div className="sm:flex sm:flex-col ">
                         {socialMedia.map((button, index) => (
-                            <a key={index} className="flex text-lime-500 hover:text-lime-600 text-left text-lg md:text-sms" href={button.href} target="_blank">
+                            <a key={index} className="flex text-lime-500 hover:text-lime-600 text-left text-lg" href={button.href} target="_blank">
                                 {button.text}
                             </a>
                         ))}
