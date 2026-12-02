@@ -30,7 +30,7 @@ export const router = createHashRouter([
       { path: "/servers", element: <ServersList /> },
       { path: "/links", element: <BunchOfLinks /> },
     ],
-  }, { path: "/register", element: <Register /> }
+  }, { path: "/register", element: <Register />, errorElement: <ErrorScreen /> }
 ]);
 
 export default router
