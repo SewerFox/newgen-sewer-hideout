@@ -3,8 +3,29 @@ import Race1stLogo from "../../../assets/events/league/1ed/racing-logo.png"
 import FinalsJSON from "../../../assets/events/league/1ed/results/finals-round.json"
 import VideoLinks from "../../../assets/events/video-links.json"
 import { Link } from 'react-router-dom'
+import { useEffect, useState } from 'react'
 
 export function RacingLeague1st() {
+    const [players, setPlayers] = useState([])
+    const [refresh, setRefresh] = useState(false)
+    const baseURL = "https://api.sewergusta.online/register"
+
+    useEffect(() => {
+        const handleGET = async () => {
+            try {
+                const res = await fetch(baseURL)
+                if (!res.ok) throw new Error(`HTTP ${res.status}`)
+
+                const playersList = await res.json()
+                setPlayers(Array.isArray(playersList.data) ? playersList.data : [])
+            } catch (err) {
+                console.error("Error: ", err)
+            }
+        }
+
+        handleGET()
+        if (refresh) setRefresh(false)
+    }, [refresh])
 
     return (
         <>
@@ -12,6 +33,24 @@ export function RacingLeague1st() {
                 <h1 className='text-yellow-400 text-2xl'>Welcome to the 1st Edition of STK Racing League!</h1>
                 <p> This tournament will be played between <b>February(?) and April(?) of 2027</b>, starting xxx z and ending yyy a.<br /> It will be organized by Gusta, with some support by FabianF (I hope). <br /> The races will happen in the server <i>STK Konqi Racing League</i>. <br /> You need to register to participate in this event. <br /> Enter <Link className='text-yellow-300 hover:text-yellow-400' to="/register">here</Link> to register <br /> Also, please make sure to read the rules below.</p>
             </HeaderWithImage>
+            <div className='mb-1 mt-1 border-b-2 border-b-green-600 pb-1'>
+                <Details title="Registered Players">
+                    <p className="mb-1">The list is updated <b>automatically</b> (blame my vibe-coded API for it lol)</p>
+                    <ol className="list-decimal list-inside space-y-2 mb-1.5">
+                        {
+                            players.map(player => {
+                                return (
+                                    <li><b>{player.username}</b>, from {player.country}</li>
+                                )
+                            })
+                        }
+                    </ol>
+                    <button
+                    className="cursor-pointer text-sm bg-lime-700 border border-lime-400 p-1 rounded-md
+                    hover:bg-lime-500 active:bg-lime-400"
+                    onClick={() => setRefresh(false)}>Refresh</button>
+                </Details>
+            </div>
             <div className='mt-2.5 mb-2.5'>
                 <Details title="0 - League Overview ">
                     <div className='mb-5'>
@@ -138,7 +177,6 @@ export function RacingLeague1st() {
                             </div>
 
                             <div className='md:w-fit overflow-x-auto border-2 border-green-600 rounded-md p-2.5 flex gap-12 items-center text-center'>
-                                {console.log(FinalsJSON)}
                                 {/* Quarterfinals */}
                                 <section className="flex flex-col gap-3">
                                     <a href={VideoLinks.raceleague1st.quarter1} className='text-green-300 hover:text-green-400 font-bold text-center text-sm'>Quarterfinals(1) <br /> 00/00/2027</a>
