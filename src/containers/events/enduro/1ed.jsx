@@ -1,8 +1,17 @@
-import { HeaderWithImage, Details, RankingTable } from '../../../components'
+import { HeaderWithImage, Details, EnduroTable } from '../../../components'
 import Enduro1stLogo from "../../../assets/events/enduro/1ed/enduro-logo.png"
 import VideoLinks from "../../../assets/events/video-links.json"
 
 export function Enduro1st() {
+
+    const csvArray = [
+        "https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/enduro/1ed/results/enduro-12.csv",
+        "https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/enduro/1ed/results/enduro-34.csv",
+        "https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/enduro/1ed/results/enduro-56.csv",
+        "https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/enduro/1ed/results/enduro-78.csv",
+        "https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/enduro/1ed/results/enduro-910.csv",
+        "https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/enduro/1ed/results/enduro-11_12.csv"
+    ]
 
     return (
         <>
@@ -13,10 +22,8 @@ export function Enduro1st() {
             </HeaderWithImage>
             <div className='mt-2.5 mb-2.5'>
                 <Details title="0 - Ranking table">
-                    <RankingTable
-                        csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/enduro/1ed/enduro-1st.csv"}
-                        tableStyle={"ranking-cols"} cols={16}
-                        allowSorting={true} allowDropping={0}
+                    <EnduroTable
+                        csvArray={csvArray} cols={16} allowDropping={0}
                         scoringSystem={[0, 10, 8, 6, 5, 4, 3, 2, 1]}
                     >
                         <p>#</p>
@@ -35,7 +42,7 @@ export function Enduro1st() {
                         <p className="text-gray-400 font-extrabold">Green Valley (cancelled)</p>
                         <p>Antediluvian Abyss</p>
                         <p>Subsea</p>
-                    </RankingTable>
+                    </EnduroTable>
                     <div className='w-11/12 m-auto mt-3 mb-3 overflow-x-auto border-2 border-green-600 rounded-md p-2'>
                         <h4 className='font-bold text-lg'>Notes:</h4>
                         <p> - Was added 3 points for ElTuneado009 (in the Hacienda race), as he was leading when game crashed in lap 6</p>

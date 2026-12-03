@@ -1,5 +1,6 @@
 export * from "./background"
 export * from "./details"
+export * from "./enduro_table"
 export * from "./footer"
 export * from "./grid_box"
 export * from "./header_with_image"

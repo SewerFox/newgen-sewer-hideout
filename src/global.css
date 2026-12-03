@@ -9,7 +9,7 @@
   --num-cols: 0;
 }
 
-.ranking-cols {
+.ranking-enduro {
     display: grid;
     grid-template-columns: 32px 192px 64px repeat(var(--num-cols), 192px);
 }

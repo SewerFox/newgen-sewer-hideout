@@ -1,7 +1,15 @@
-import { HeaderWithImage, Details, RankingTable } from '../../../components'
+import { HeaderWithImage, Details, RankingTable, EnduroTable } from '../../../components'
 import Enduro2stLogo from "../../../assets/events/enduro/2ed/enduro-logo.png"
 
 export function Enduro2nd() {
+
+    const csvArray = [
+        "about:blank",
+        "about:blank",
+        "about:blank", 
+        "about:blank",
+        "about:blank"
+    ]
 
     return (
         <>
@@ -12,10 +20,8 @@ export function Enduro2nd() {
             <div className='mt-2.5 mb-2.5'>
                 <Details title="0 - Ranking table">
                     <h2 className=' text-center font-bold text-xl mb-2.5'>⚠️ Under construction ⚠️</h2>
-                    <RankingTable
-                        csvUrl={"about:blank"}
-                        tableStyle={"ranking-cols"} cols={15}
-                        allowSorting={true} allowDropping={0}
+                    <EnduroTable
+                        csvArray={csvArray} cols={15} allowDropping={0}
                         scoringSystem={[0, 12, 10, 8, 6, 5, 4, 3, 2, 1]}
                     >
                         <p>#</p>
@@ -33,7 +39,7 @@ export function Enduro2nd() {
                         <p>undefined yet</p>
                         <p>undefined yet</p>
                         <p>undefined yet</p>
-                    </RankingTable>
+                    </EnduroTable>
                 </Details>
 
                 <Details title="1 - Calendar">
