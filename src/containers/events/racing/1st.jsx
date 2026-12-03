@@ -59,9 +59,6 @@ export function RacingLeague1st() {
                             <div className='w-fit m-auto md:w-full'>
                                 <RankingTable
                                     csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/league/1ed/results/groupA.csv"}
-                                    tableStyle={"ranking-single"}
-                                    allowSorting={false} allowDropping={0}
-                                    scoringSystem={[0]}
                                 >
                                     <p>#</p>
                                     <p>Player</p>
@@ -76,9 +73,6 @@ export function RacingLeague1st() {
                             <div className='w-fit m-auto md:w-full'>
                                 <RankingTable
                                     csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/league/1ed/results/groupB.csv"}
-                                    tableStyle={"ranking-single"}
-                                    allowSorting={false} allowDropping={0}
-                                    scoringSystem={[0]}
                                 >
                                     <p>#</p>
                                     <p>Player</p>
@@ -93,9 +87,6 @@ export function RacingLeague1st() {
                             <div className='w-fit m-auto md:w-full'>
                                 <RankingTable
                                     csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/league/1ed/results/groupC.csv"}
-                                    tableStyle={"ranking-single"}
-                                    allowSorting={false} allowDropping={0}
-                                    scoringSystem={[0]}
                                 >
                                     <p>#</p>
                                     <p>Player</p>
@@ -110,9 +101,6 @@ export function RacingLeague1st() {
                             <div className='w-fit m-auto md:w-full'>
                                 <RankingTable
                                     csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/league/1ed/results/groupD.csv"}
-                                    tableStyle={"ranking-single"}
-                                    allowSorting={false} allowDropping={0}
-                                    scoringSystem={[0]}
                                 >
                                     <p>#</p>
                                     <p>Player</p>
@@ -127,9 +115,6 @@ export function RacingLeague1st() {
                             <div className='w-fit m-auto md:w-full'>
                                 <RankingTable
                                     csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/league/1ed/results/groupE.csv"}
-                                    tableStyle={"ranking-single"}
-                                    allowSorting={false} allowDropping={0}
-                                    scoringSystem={[0]}
                                 >
                                     <p>#</p>
                                     <p>Player</p>
@@ -144,9 +129,6 @@ export function RacingLeague1st() {
                             <div className='w-fit m-auto md:w-full'>
                                 <RankingTable
                                     csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/league/1ed/results/groupF.csv"}
-                                    tableStyle={"ranking-single"}
-                                    allowSorting={false} allowDropping={0}
-                                    scoringSystem={[0]}
                                 >
                                     <p>#</p>
                                     <p>Player</p>
@@ -166,9 +148,6 @@ export function RacingLeague1st() {
                                 <a href={VideoLinks.raceleague1st.wildCards} className='text-green-300 hover:text-green-400 font-bold text-center'>Wild Cards Showdown - 00/00/2027</a>
                                 <RankingTable
                                     csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/league/1ed/results/wild-cards.csv"}
-                                    tableStyle={"ranking-single"}
-                                    allowSorting={false} allowDropping={0}
-                                    scoringSystem={[0]}
                                 >
                                     <p>#</p>
                                     <p>Player</p>

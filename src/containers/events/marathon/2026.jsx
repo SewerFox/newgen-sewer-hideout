@@ -15,9 +15,6 @@ export function EoW2026() {
                 <Details title="0 - Table ">
                     <RankingTable
                         csvUrl={"https://raw.githubusercontent.com/SewerFox/newgen-sewer-hideout/refs/heads/main/src/assets/events/marathon/eow26-results.csv"}
-                        tableStyle={"ranking-single"}
-                        allowSorting={false} allowDropping={0}
-                        scoringSystem={[0]}
                     >
                         <p>#</p>
                         <p>Player</p>

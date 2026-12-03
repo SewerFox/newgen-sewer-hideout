@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import Papa from "papaparse"
 import '../../global.css'
 
-export function RankingTable({ children, csvUrl, cols }) {
+export function RankingTable({ children, csvUrl }) {
     const [resultsTable, setResultsTable] = useState([])
 
     useEffect(() => {
@@ -38,8 +38,6 @@ export function RankingTable({ children, csvUrl, cols }) {
             table.push(<p className={getPositionClass(i)}>{resultsTable[i][j]}</p>)
         }
     }
-
-    document.querySelector(':root').style.setProperty('--num-cols', cols - 3)
 
     return (
         <div className='w-fit max-w-11/12 m-auto mt-3 mb-3 overflow-x-auto border-2 border-green-600 rounded-md text-left'>
