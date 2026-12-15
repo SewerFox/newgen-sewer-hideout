@@ -16,7 +16,7 @@
 
 .ranking-single {
     display: grid;
-    grid-template-columns: 32px 128px 108px;
+    grid-template-columns: 32px 192px 108px;
 }
 
 /* Position marks */
