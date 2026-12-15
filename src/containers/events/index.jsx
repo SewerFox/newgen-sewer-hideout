@@ -10,7 +10,11 @@ export function Events() {
         <div className="flex flex-col items-center">
             <div className="text-center sm:flex items-baseline gap-2 m-1.5">
                 <h1 className='text-green-400 text-2xl'>Next event: </h1>
-                <Link className='text-red-200 hover:text-red-300 text-2xl' to="/events/endyear2026">STK End-of-Year Marathon 2026</Link>
+                <Link className='text-yellow-200 hover:text-yellow-300 text-2xl' to="/events/raceleague1st">STK Racing League 1st ed.</Link>
+            </div>
+            <div className="text-center sm:flex items-baseline gap-2 m-1.5">
+                <h1 className='text-green-400 text-xl'>Finished event: </h1>
+                <Link className='text-red-200 hover:text-red-300 text-xl' to="/events/endyear2026">STK End-of-Year Marathon 2026</Link>
             </div>
             <div className="text-center items-center m-1.5">
                 <h1 className='text-green-400 text-2xl mb-1.5'>Planned events:</h1>
@@ -36,7 +40,10 @@ export function Events() {
             </div>
             <div className="text-center items-center m-1.5">
                 <Details title="Old events:">
-                    <Link className='text-green-200 hover:text-green-300 text-lg' to="/events/enduro1st">STK Enduro Tournament 1º Ed.</Link>
+                    <div className='grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-5'>
+                        <Link className='text-green-200 hover:text-green-300 text-lg' to="/events/enduro1st">STK Enduro Tournament 1º Ed.</Link>                    
+                        <Link className='text-green-200 hover:text-green-300 text-lg' to="/events/endyear2026">STK End-of-Year Marathon 2026</Link>
+                    </div>
                     <p className='text-green-300 text-lg'>For older events, take a look here:</p>
                     <a className='text-white hover:text-green-400 text-md mb-1.5' href="https://gustanator.github.io/stk-yapira/events/index.html">Click here!</a>
                 </Details>
