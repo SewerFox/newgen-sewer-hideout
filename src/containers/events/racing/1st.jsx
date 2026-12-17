@@ -31,7 +31,7 @@ export function RacingLeague1st() {
         <>
             <HeaderWithImage src={Race1stLogo} border={true}>
                 <h1 className='text-yellow-400 text-2xl'>Welcome to the 1st Edition of STK Racing League!</h1>
-                <p> This tournament will be played between <b>February(?) and April(?) of 2027</b>, starting xxx z and ending yyy a.<br /> It will be organized by Gusta, with some support by FabianF (I hope). <br /> The races will happen in the server <i>STK Konqi Racing League</i>. <br /> You need to register to participate in this event. <br /> Enter <Link className='text-yellow-300 hover:text-yellow-400' to="/register">here</Link> to register <br /> Also, please make sure to read the rules below.</p>
+                <p> This tournament will be played between <b>February and April (or even more) of 2027</b>.<br /> It will be organized by Gusta, with some support by FabianF (I hope). <br /> The races will happen in the server <i>STK Konqi Official Racing League Server</i>. <br /> You need to register to participate in this event until Feb. 7th of 2027. <br /> Enter <Link className='text-yellow-300 hover:text-yellow-400' to="/register">here</Link> to register <br /> Also, please make sure to read the rules below.</p>
             </HeaderWithImage>
             <div className='mb-1 mt-1 border-b-2 border-b-green-600 pb-1'>
                 <Details title="Registered Players">
@@ -46,9 +46,9 @@ export function RacingLeague1st() {
                         }
                     </ol>
                     <button
-                    className="cursor-pointer text-sm bg-lime-700 border border-lime-400 p-1 rounded-md
+                        className="cursor-pointer text-sm bg-lime-700 border border-lime-400 p-1 rounded-md
                     hover:bg-lime-500 active:bg-lime-400"
-                    onClick={() => setRefresh(false)}>Refresh</button>
+                        onClick={() => setRefresh(false)}>Refresh</button>
                 </Details>
             </div>
             <div className='mt-2.5 mb-2.5'>
@@ -314,7 +314,42 @@ export function RacingLeague1st() {
                 </Details>
 
                 <Details title="1 - Rules">
-                    <h2 className='font-bold text-xl mb-2.5'>⚠️ Under construction ⚠️</h2>
+                    <h3 className='font-bold'>1.1 Schedule</h3>
+                    <ul>
+                        <li className='text-yellow-200'>The registration will be opened until the last minute of February, 7th of 2027 (probably with some stretch, depending of the organizers lazy lol)</li>
+                        <li className='text-yellow-200'>Each round will start at 16:30 UTC (converted times to your region in: <a className='text-yellow-400 hover:text-yellow-500' href="https://www.timeanddate.com/worldclock/fixedtime.html?msg=STK+Marathon%27s+race+start+time&iso=20261010T16&p1=1440" target="_blank">Time zone converter</a>).</li>
+                        <li className='text-yellow-200'> The round will start at most 10 minutes after the scheduled time (to wait for the registered players), but if someone forgets to appear there in this time, he’ll be disqualified/WOd, so stay alert with the date/time.</li>
+                        <li className='text-yellow-200 font-black'> If you are unable to participate in some round, talk with some organizer in <a href="https://discord.gg/9A5XvTZs8" className='text-yellow-300 hover:text-yellow-400'>our Discord channel</a> or <a href="https://matrix.to/#/#supertuxkart_b-side_space:matrix.org" className='text-yellow-300 hover:text-yellow-400'>Matrix channnel</a></li>
+                    </ul>
+
+                    <h3 className='font-bold'>1.2 Championship format</h3>
+                    <ul>
+                        <li className='text-yellow-200'><i> The league format will be entirely structured when the registration is over.</i>
+                        </li>
+                        <li className='text-yellow-200'>Each round (either a group match, an extra GP (like “Last chance GP” or “Loser bracket GP” or the knockout duels) will be a Grand Prix with the number of players of each group (+ one, if the players number be an even number).</li>
+                        <li className='text-yellow-200'> <b>IN THE GROUP MATCHES:</b> <br />
+                            - The winners of each group will be qualified to the knockout round <br />
+                            - The seconds will participate in a wild card match (explained below)
+                        </li>
+                        <li className='text-yellow-200'> <b>IN THE WILD CARDS MATCH</b> <br />
+                            - It will be determined (it’ll change depending of the groups/players number)
+                        </li>
+                        <li className='text-yellow-200'> <b>IN THE KNOCKOUT ROUND</b> <br />
+                            - As it will be a bunch of *duels*, the winner will pass to the next round (duh).</li>
+                    </ul>
+
+                    <h3 className='font-bold'>1.3 Substitutes</h3>
+                    <ul>
+                        <li className='text-yellow-200'> If someone doesn't appear in the lobby for the round, someone with the same ability that isn't registered, but is there (in the lobby) will replace the absent player.</li>
+                        <li className='text-yellow-200'> If no one else is there, the organizers will invite someone and/or send a message on STK Discord channel to find some disponible player.</li>
+                    </ul>
+
+                    <h3 className='font-bold'>1.4 Prohibited behaviour list</h3>
+                    <ul>
+                        <li className='text-yellow-200'> Don't drive in the reverse direction of the players (or do anything that will disturb, like stopping in the middle of the track without any reason). If you try to do this, well… the server (that was modded by Heuchi1/kimden) will just kick you :)</li>
+                        <li className='text-yellow-200'> Don't offend anyone with extremely heavy words (racism or another type of prejudice, many swear words directed at some players, the organizers or anyone else, or any big scuffle). If you dare to do this, you can be banned for the rest of the tournament or, in worse cases, of all future events.</li>
+                    </ul>
+                    <p className='text-yellow-300'><i>Depending on your behaviour, organizers may report you to STK admins, and the consequences can be even bigger for you.</i></p>
                 </Details>
 
                 <Details title="2 - Suggestions">
